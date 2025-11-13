@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUXURY</title>
+  <link rel="stylesheet" href="checkout.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header class="navbar">
+<div class="logo" id="logo">
+      <IMG src="images/logo.png" alt="Logo" />
+      <span >LUXURY</span>
+    </div>
+    <nav class="menu">
+      <a href="login.html" >Trang chủ</a>
+      <a href="product.html">Sản phẩm</a>
+      <a href="help.html">Giới thiệu</a>
+      <a href="contact.html">Liên hệ</a>
+      <a href="account/account.html" class="active"> TÀI KHOẢN CỦA TÔI</a>
+    </nav>
+  </header>
+
+   <div class="checkout-container">
+    <form class="checkout-form">
+      <h3>Thông tin giao hàng</h3>
+      <input type="text" placeholder="Nhập họ và tên" required>
+      <input type="tel" placeholder="Nhập số điện thoại" required>
+      <input type="email" placeholder="Nhập email (không bắt buộc)">
+      <input type="text" placeholder="Quốc gia" value="Vietnam" disabled>
+      <input type="text" placeholder="Địa chỉ, tên đường">
+      <input type="text" placeholder="Tỉnh/TP, Quận/Huyện, Phường/Xã">
+
+      <h3>Phương thức giao hàng</h3>
+      <input type="text" placeholder="Nhập địa chỉ để xem các phương thức giao hàng">
+
+      <h3>Phương thức thanh toán</h3>
+      <div class="payment-method">
+        <label>
+          <input type="radio" name="payment" checked>
+          Thanh toán khi giao hàng (không áp dụng đơn hàng dưới 1.000.000)
+        </label>
+        <label>
+          <input type="radio" name="payment">
+          Chuyển khoản qua QR - BIDV
+        </label>
+      </div>
+
+      <textarea placeholder="Ghi chú đơn hàng"></textarea>
+    </form>
+
+    <div class="checkout-summary">
+      <div class="cart-item">
+        <img src="images/dcvangdinhkc.jpg" alt="Sản phẩm">
+        <div>
+          <p class="product-name">Dây liền mặt vàng 14K gắn đá CZ LUXURY ALPK000680F1CZ1</p>
+          <div class="quantity-control">
+            <button onclick="changeQuantity(-1)">-</button>
+            <input id="quantity" type="text" value="1" readonly>
+            <button onclick="changeQuantity(1)">+</button>
+          </div>
+          <p class="product-price">9,660,000đ</p>
+        </div>
+      </div>
+
+      <div class="discount-code">
+        <label>Mã khuyến mãi</label>
+        <input type="text" placeholder="Nhập mã khuyến mãi">
+        <button>Áp dụng</button>
+      </div>
+
+      <div class="order-summary">
+        <p>Tổng tiền hàng: <span id="subtotal">9,660,000đ</span></p>
+        <p>Phí vận chuyển: <strong>Miễn phí</strong></p>
+        <p class="total">Tổng thanh toán: <span id="total">9,660,000đ</span></p>
+      </div>
+
+      <button class="place-order">Đặt hàng</button>
+    </div>
+  </div>
+
+
+
+
+      <!-- 🔹 FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <!-- Cột 1 -->
+      <div class="footer-col">
+        <img src="images/logo.png" alt="LUXURY Logo" class="footer-logo">
+        <p>Công ty Cổ phần Tập Đoàn Vàng Bạc Đá Quý LUXURY</p>
+        <p>Địa chỉ: Tòa nhà LUXURY Tower, 55 Lê Duẩn, Ba Đình, Hà Nội</p>
+        <p>Điện thoại: 1800 1168</p>
+        <p>Email: info@LUXURY.vn</p>
+        <p>GCN ĐKKD: 0100558153 Ngày cấp: 11/04/2007<br>Cơ quan cấp: Sở KHĐT TP Hà Nội</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/28/Bo_cong_thuong_logo.png" alt="Bộ Công Thương" class="bo-cong-thuong">
+        <p class="copyright">Copyright © 2024 © LUXURY Gold & Gems Group</p>
+      </div>
+
+      <!-- Cột 2 -->
+      <div class="footer-col">
+        <h4>VỀ CHÚNG TÔI</h4>
+        <ul>
+          <li><a href="#">Về trang sức LUXURY</a></li>
+          <li><a href="#">Kinh doanh bán sỉ</a></li>
+        </ul>
+      </div>
+
+      <!-- Cột 3 -->
+      <div class="footer-col">
+        <h4>DỊCH VỤ KHÁCH HÀNG</h4>
+        <ul>
+          <li><a href="#">Điều khoản mua bán</a></li>
+          <li><a href="#">LUXURY Elite Club</a></li>
+          <li><a href="#">Chính sách & Bảo hành</a></li>
+        </ul>
+      </div>
+
+      <!-- Cột 4 -->
+      <div class="footer-col">
+        <h4>TIN TỨC</h4>
+        <ul>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Tin khuyến mãi</a></li>
+          <li><a href="#">Tin trang sức</a></li>
+        </ul>
+
+        <h4>KẾT NỐI VỚI CHÚNG TÔI</h4>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+
+        <h4>PHƯƠNG THỨC THANH TOÁN</h4>
+        <div class="payment-icons">
+          <img src="https://cdn-icons-png.flaticon.com/512/196/196578.png" alt="Visa">
+          <img src="https://cdn-icons-png.flaticon.com/512/196/196565.png" alt="Mastercard">
+          <img src="https://cdn-icons-png.flaticon.com/512/825/825454.png" alt="Momo">
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="checkout.js"></script>
+</body>
+</html>

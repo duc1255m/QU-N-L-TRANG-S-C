@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUXURY</title>
+  <link rel="stylesheet" href="bmw-x5.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header class="navbar">
+<div class="logo" id="logo">
+      <IMG src="../images/logo.png" alt="Logo" />
+      <span >LUXURY</span>
+    </div>
+    <nav class="menu">
+      <a href="../login.html" >Trang chủ</a>
+      <a href="../product2.html" class="active">Sản phẩm</a>
+      <a href="../help2.html">Giới thiệu</a>
+      <a href="../contact2.html">Liên hệ</a>
+      <a href="../account/account.html"> TÀI KHOẢN CỦA TÔI</a>
+    </nav>
+  </header>
+  
+    <div class="container">
+    <div class="product-detail">
+      <div class="image-section">
+        <img id="productImage" src="../images/lckc.jpg" alt="Sản phẩm">
+      </div>
+
+      <div class="info-section">
+        <p class="product-code">Mã sản phẩm: <span id="productCode">ALPK00068F01CZ1</span></p>
+        <h2 id="productName">Lắc tay bạc gắn đá</h2>
+        <p class="price"><span id="productPrice">7,720,000đ</span></p>
+        <p class="note">💡 Giá bán có thể thay đổi tùy thuộc vào kích thước và trọng lượng thực tế của sản phẩm</p>
+        <button id="buyBtn" class="buy-button">MUA NGAY</button>
+
+        <div class="store-system">
+          <label for="store">🏬 Hệ thống cửa hàng:</label>
+          <select id="store">
+            <option>Chọn chi nhánh</option>
+            <option>Trung tâm trang sức LUXURY Hồ Chí Minh</option>
+            <option>Trung tâm vàng bạc LUXURY Hà Nội</option>
+            <option>Trung tâm kim cương LUXURY Bà Rịa</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="tabs">
+      <button class="tab active" data-tab="detail">CHI TIẾT SẢN PHẨM</button>
+      <button class="tab" data-tab="warranty">CHÍNH SÁCH BẢO HÀNH</button>
+      <button class="tab" data-tab="exchange">CHÍNH SÁCH THU ĐỔI</button>
+      <button class="tab" data-tab="quality">CAM KẾT CHẤT LƯỢNG</button>
+    </div>
+
+    <div class="tab-content active" id="detail">
+      <table>
+        <tr><th>Hàm lượng vàng</th><td>Vàng 14K</td></tr>
+        <tr><th>Đá chính</th><td>Đá CZ</td></tr>
+      </table>
+      <p>
+        Biểu Tượng Của Đẳng Cấp & Vị Thế – LUXURY Giới Thiệu Dây Chuyền Vàng Tinh Xảo!
+        <br><br>
+        Dây chuyền vàng luôn là lựa chọn hàng đầu của giới mộ điệu, thể hiện sự sang trọng vượt trội và đẳng cấp quý phái.
+        Chất liệu vàng nguyên chất cùng những đường nét thiết kế tinh xảo khiến sản phẩm luôn mang lại vẻ đẹp vĩnh cửu.
+      </p>
+    </div>
+
+    <div class="tab-content" id="warranty">
+      <p>Sản phẩm được bảo hành 12 tháng tại hệ thống LUXURY toàn quốc.</p>
+    </div>
+
+    <div class="tab-content" id="exchange">
+      <p>Hỗ trợ thu đổi trong vòng 30 ngày với điều kiện sản phẩm còn nguyên vẹn, chưa qua sử dụng.</p>
+    </div>
+
+    <div class="tab-content" id="quality">
+      <p>LUXURY cam kết mang đến sản phẩm vàng và đá quý đạt tiêu chuẩn chất lượng cao nhất.</p>
+    </div>
+  </div>
+
+  <div id="successPopup" class="popup">
+    <div class="popup-content">
+      <h3>✅ Đặt hàng thành công!</h3>
+      <p>Cảm ơn bạn đã tin tưởng và lựa chọn sản phẩm của LUXURY.</p>
+      <button id="closePopup">Đóng</button>
+    </div>
+  </div>
+  <script src="bmw-x5.js"></script>
+</body>
+</html>
+

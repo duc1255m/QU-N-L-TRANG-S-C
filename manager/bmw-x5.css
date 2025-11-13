@@ -1,0 +1,231 @@
+/* Reset mặc định */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Thanh navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  padding: 15px 60px;
+  border-bottom: 1px solid #e0e0e0;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+  position: fixed;      /* Giữ cố định khi cuộn */
+  top: 0;               /* Dính lên đầu trang */
+  width: 100%;          /* Chiếm toàn chiều ngang */
+  z-index: 1000;        /* Đảm bảo nằm trên cùng */
+
+}
+
+/* === LOGO === */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #222;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.logo img {
+  width: 45px;          /* Kích thước hình logo */
+  height: 45px;
+  object-fit: contain;
+}
+
+.logo span {
+  font-family: 'Playfair Display', serif; /* Font sang trọng */
+  color: #b8860b;        /* Màu vàng kim sang trọng */
+  font-size: 24px;
+  letter-spacing: 2px;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+  color: #cdaa7d;
+}
+
+
+/* Menu */
+.menu a {
+  text-decoration: none;
+  color: #666;
+  margin-left: 30px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* Hover và Active */
+.menu a:hover,
+.menu a.active {
+  color: #27ae60;
+}
+
+/* Biểu tượng */
+.menu i {
+  margin-right: 6px;
+}
+
+/* Đáp ứng mobile */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .menu a {
+    margin: 0 10px;
+  }
+}
+
+/* Nội dung sản phẩm */
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.product-detail {
+  display: flex;
+  gap: 40px;
+}
+
+.image-section img {
+  width: 350px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.info-section {
+  flex: 1;
+}
+
+.info-section h2 {
+  color: #222;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.product-code {
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.price {
+  color: #c00;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.note {
+  font-size: 13px;
+  color: #777;
+}
+
+.buy-button {
+  background-color: #d80000;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+.buy-button:hover {
+  background-color: #a70000;
+}
+
+.store-system {
+  margin-top: 20px;
+}
+
+.store-system select {
+  margin-top: 8px;
+  padding: 8px;
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.tabs {
+  margin-top: 30px;
+  border-bottom: 2px solid #eee;
+  display: flex;
+  gap: 10px;
+}
+
+.tab {
+  background: none;
+  border: none;
+  font-weight: bold;
+  color: #777;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.tab.active {
+  color: #c00;
+  border-bottom: 2px solid #c00;
+}
+
+.tab-content {
+  display: none;
+  padding: 20px 0;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+table th, table td {
+  padding: 8px;
+  border: 1px solid #eee;
+}
+
+.popup {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.5);
+  align-items: center;
+  justify-content: center;
+}
+
+.popup-content {
+  background: white;
+  padding: 25px;
+  text-align: center;
+  border-radius: 8px;
+  width: 300px;
+}
+
+.popup-content h3 {
+  color: green;
+}
+
+.popup-content button {
+  background: #c00;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  cursor: pointer;
+  border-radius: 4px;
+  margin-top: 10px;
+}
